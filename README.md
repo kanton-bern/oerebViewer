@@ -20,7 +20,7 @@ NUXT_ENV_TOKEN_PASSWORD=password
 See [Custom Configuration](#custom-configuration) for configuration instructions.
 
 ## Platform
-If you don't use Docker, the `Node` runtime version `20.19` or newer (`22` recommended, see `.nvmrc`) is required for the build step.
+If you don't use Docker, the `Node` runtime version `24` or newer (see `.nvmrc`) is required for the build step.
 Check out [Node](https://nodejs.org/) for more information.
 
 # Use with Docker

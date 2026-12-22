@@ -178,7 +178,7 @@ export const pdfService = {
 export const externalService = {
   // get external URL by EGRID - placeholder {{EGRID}}, {{language}} and {{languageUppercase}} - disabled if false
   getExternalUrlByEGRID: //false,
-	'https://www.topo.apps.be.ch/pub/map/?lang={{language}}&datatheme=OEREB_FK&DIPANU_DIPANUF_KMGDM1=DIPANUF_EGRID={{EGRID}}',
+    'https://www.topo.apps.be.ch/pub/map/?lang={{language}}&datatheme=OEREB_FK&DIPANU_DIPANUF_KMGDM1=DIPANUF_EGRID={{EGRID}}',
 }
 
 /**
@@ -189,7 +189,7 @@ export const externalService = {
 export const ownerService = {
   // get external URL by EGRID - placeholder {{number}}, {{municipalityCode}}, {{EGRID}}, {{language}} and {{languageUppercase}} - disabled if false
   getOwnerUrlByEGRID: //false,
-	'https://grudis-public.apps.be.ch/grudis-public/ui/grundstueck/es?egrid={{EGRID}}&language={{language}}',
+    'https://grudis-public.apps.be.ch/grudis-public/ui/grundstueck/es?egrid={{EGRID}}&language={{language}}',
 }
 
 /**
@@ -207,5 +207,5 @@ export const userInterface = {
  */
 export const externalInstructions = {
   instructionUrl: //false,
-	'https://oerebfiles.apps.be.ch/docs/oereb/oerebviewer/ÖREBK_BE_ÖREB_Viewer_Benutzeranleitung_{{languageUppercase}}.pdf', // url to external instruciton - place holder {{language}} and {{languageUppercase}} - disabled if false
+    'https://oerebfiles.apps.be.ch/docs/oereb/oerebviewer/ÖREBK_BE_ÖREB_Viewer_Benutzeranleitung_{{languageUppercase}}.pdf', // url to external instruciton - place holder {{language}} and {{languageUppercase}} - disabled if false
 }
